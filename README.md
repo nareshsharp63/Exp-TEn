@@ -1,5 +1,5 @@
-# Exp-TEn
-# Exp_10_Design-and-Implementation-of-an-Automatic-Street-Lighting-System-Using-STM32
+# Exp-11
+# Exp_11_Design-and-Implementation-of-an-Automatic-Street-Lighting-System-Using-STM32
 ## Aim
 
 To design and implement an **Automatic Street Lighting System using STM32 Nucleo-L031K6** that senses the surrounding light intensity and automatically switches the streetlight **ON during dark conditions** and **OFF during bright conditions**.
